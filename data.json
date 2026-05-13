@@ -1,0 +1,22 @@
+{
+  "projects": [
+    {
+      "title": "Dynamic Portfolio",
+      "description": "A portfolio that updates without changing code.",
+      "link": "https://example.com/portfolio"
+    }
+  ],
+  "certificates": [
+    {
+      "title": "JavaScript Mastery",
+      "issuer": "Udemy",
+      "year": "2023"
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Best Developer Award",
+      "year": "2024"
+    }
+  ]
+}

@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Om Hire — AI & ML Portfolio</title>
+  <meta name="description"
+    content="Portfolio of Om Hire — AI & Machine Learning student, cloud computing explorer, and award-winning innovator." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Orbitron:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="cursor"></div>
+  <div class="cursor-ring"></div>
+  <canvas id="bg-canvas"></canvas>
+  <div class="floating-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="orb orb-4"></div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="nav-brand">OM.</a>
+    <button class="nav-hamburger" id="nav-hamburger"
+      aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-badge"><span class="dot"></span> Available for opportunities</div>
+      <h1>Hi, I'm <span class="gradient-text">Om Hire</span></h1>
+      <div class="typed-line"><span id="typed-text"></span></div>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="#contact" class="btn-secondary">Get In Touch</a>
+      </div>
+      <div class="scroll-indicator">
+        <div class="mouse"></div><span>Scroll down</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="section-header reveal">
+      <p class="section-label">About Me</p>
+      <h2 class="section-title">Passionate About AI & Innovation</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>I'm <strong>Om Hire</strong>, a dedicated student of Artificial Intelligence and Machine Learning. I
+          specialize in building intelligent systems — from CNN-based disease detectors to cloud-powered solutions. My
+          passion lies at the intersection of cutting-edge AI research and real-world impact.</p>
+        <p>With hands-on experience in TensorFlow, Python, AWS Cloud, and full-stack development, I transform complex
+          problems into elegant, deployable solutions. Award-winning innovator at national-level competitions.</p>
+      </div>
+      <div class="stats-row reveal">
+        <div class="stat-item">
+          <div class="stat-number" data-count="15" data-suffix="+">0</div>
+          <div class="stat-label">Projects</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-count="6" data-suffix="">0</div>
+          <div class="stat-label">Certifications</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-count="2" data-suffix="">0</div>
+          <div class="stat-label">Awards</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section" id="education">
+    <div class="section-header reveal">
+      <p class="section-label">Academic Journey</p>
+      <h2 class="section-title">Education</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="education-timeline reveal">
+      <div class="edu-card" data-tilt>
+        <div class="edu-icon"><i class="fas fa-university"></i></div>
+        <div class="edu-content">
+          <div class="edu-period">2025 — 2028</div>
+          <h3>Bachelor of Engineering — Computer Science</h3>
+          <p class="edu-institution"><i class="fas fa-map-marker-alt"></i> MMIT (Marathwada Mitra Mandal's Institute of
+            Technology)</p>
+          <p class="edu-desc">Pursuing B.E. in Computer Science with focus on advanced computing, software engineering,
+            and AI systems.</p>
+          <div class="edu-tags"><span>Computer Science</span><span>B.E.</span><span>Current</span></div>
+        </div>
+        <div class="edu-status current"><span class="edu-dot-pulse"></span> Currently Pursuing</div>
+      </div>
+      <div class="edu-card" data-tilt>
+        <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+        <div class="edu-content">
+          <div class="edu-period">2022 — 2025</div>
+          <h3>Diploma in AI & Machine Learning</h3>
+          <p class="edu-institution"><i class="fas fa-map-marker-alt"></i> K.K. Wagh Polytechnic, Nashik</p>
+          <p class="edu-desc">Completed diploma with specialization in Artificial Intelligence & Machine Learning.
+            Gained hands-on experience in TensorFlow, deep learning, computer vision, and cloud computing.</p>
+          <div class="edu-tags"><span>AI/ML</span><span>Diploma</span><span>Completed</span></div>
+        </div>
+        <div class="edu-status completed"><i class="fas fa-check-circle"></i> Completed</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="section-header reveal">
+      <p class="section-label">Expertise</p>
+      <h2 class="section-title">Skills & Technologies</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="skills-grid reveal stagger-children">
+      <div class="skill-card" data-tilt>
+        <div class="skill-card-icon"><i class="fas fa-brain"></i></div>
+        <h3>AI & Machine Learning</h3>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>TensorFlow / Keras</span><span>85%</span></div>
+          <div class="skill-bar">
+            <div class="skill-bar-fill" data-width="85%"></div>
+          </div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>CNN / Deep Learning</span><span>80%</span></div>
+          <div class="skill-bar">
+            <div class="skill-bar-fill" data-width="80%"></div>
+          </div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Neural Networks</span><span>82%</span></div>
+          <div class="skill-bar">
+            <div class="skill-bar-fill" data-width="82%"></div>
+          </div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>NLP / Text Processing</span><span>70%</span></div>
+          <div class="skill-bar">
+            <div class="skill-bar-fill" data-width="70%"></div>
+          </div>
+        </div>
+      </div>
+      <div class="skill-card" data-tilt>
+        <div class="skill-card-icon"><i class="fas fa-code"></i></div>
+        <h3>Programming</h3>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Python</span><span>90%</span></div>
+          <div class="skill-bar">
+            <div class="skill-bar-fill" data-width="90%"></div>
+          </div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Java</span><span>75%</span></div>
+          <div class="skill-bar">
+            <div class="skill-bar-fill" data-width="75%"></div>
+          </div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>C</span><span>72%</span></div>
+          <div class="skill-bar">
+            <div class="skill-bar-fill" data-width="72%"></div>
+          </div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>JavaScript</span><span>75%</span></div>
+          <div class="skill-bar">
+            <div class="skill-bar-fill" data-width="75%"></div>
+          </div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>R</span><span>65%</span></div>
+          <div class="skill-bar">
+            <div class="skill-bar-fill" data-width="65%"></div>
+          </div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>HTML / CSS</span><span>85%</span></div>
+          <div class="skill-bar">
+            <div class="skill-bar-fill" data-width="85%"></div>
+          </div>
+        </div>
+      </div>
+      <div class="skill-card" data-tilt>
+        <div class="skill-card-icon"><i class="fas fa-cloud"></i></div>
+        <h3>Cloud & Tools</h3>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>AWS Cloud</span><span>80%</span></div>
+          <div class="skill-bar">
+            <div class="skill-bar-fill" data-width="80%"></div>
+          </div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Databases (SQL/NoSQL)</span><span>78%</span></div>
+          <div class="skill-bar">
+            <div class="skill-bar-fill" data-width="78%"></div>
+          </div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Git / GitHub</span><span>85%</span></div>
+          <div class="skill-bar">
+            <div class="skill-bar-fill" data-width="85%"></div>
+          </div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-label"><span>Linux / CLI</span><span>75%</span></div>
+          <div class="skill-bar">
+            <div class="skill-bar-fill" data-width="75%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="section-header reveal">
+      <p class="section-label">Portfolio</p>
+      <h2 class="section-title">Featured Projects</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="projects-grid reveal stagger-children">
+      <div class="project-card" data-tilt>
+        <div class="project-card-img-wrap"><img src="assets/images/virus.jpg" alt="Simulation Wireless Virus"
+            class="project-card-img" />
+          <div class="project-card-tag">Security</div>
+        </div>
+        <div class="project-card-body">
+          <h3>Simulation-Wireless-Virus</h3>
+          <p>Wireless simulation virus built to analyze infected systems and recover data.</p>
+          <div class="project-tech"><span>HTML</span><span>Research</span></div><a
+            href="https://github.com/om657/Simulation-Wireless-Virus" target="_blank" class="project-link">View on
+            GitHub <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="project-card" data-tilt>
+        <div class="project-card-img-wrap"><img src="assets/images/spam.jpg" alt="Email Spam Detector"
+            class="project-card-img" />
+          <div class="project-card-tag">ML</div>
+        </div>
+        <div class="project-card-body">
+          <h3>Email Spam Detector</h3>
+          <p>AI-powered email spam filtering using machine learning classification algorithms.</p>
+          <div class="project-tech"><span>Python</span><span>ML</span></div><a
+            href="https://github.com/om657/Email-spam" target="_blank" class="project-link">View on GitHub <i
+              class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="project-card" data-tilt>
+        <div class="project-card-img-wrap"><img src="assets/images/grape.jpg" alt="Grape Leaf Disease Detector"
+            class="project-card-img" />
+          <div class="project-card-tag">Deep Learning</div>
+        </div>
+        <div class="project-card-body">
+          <h3>Grape Leaf Disease Detector</h3>
+          <p>CNN & TensorFlow Lite-powered mobile-ready classifier for plant disease detection.</p>
+          <div class="project-tech"><span>Python</span><span>TensorFlow</span><span>CNN</span></div><a
+            href="https://github.com/om657/Grapes-Leaf-Disease-Detection" target="_blank" class="project-link">View on
+            GitHub <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="project-card" data-tilt>
+        <div class="project-card-img-wrap"><img src="assets/images/iris.jpg" alt="Iris Flower Classifier"
+            class="project-card-img" />
+          <div class="project-card-tag">ML</div>
+        </div>
+        <div class="project-card-body">
+          <h3>Iris Flower Classifier</h3>
+          <p>Classic ML project implementing multi-class classification on the Iris dataset.</p>
+          <div class="project-tech"><span>Python</span><span>Scikit-learn</span></div><a
+            href="https://github.com/om657/Iris-flower" target="_blank" class="project-link">View on GitHub <i
+              class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="project-card" data-tilt>
+        <div class="project-card-img-wrap"><img src="assets/images/animefx.png" alt="Anime Hand FX"
+            class="project-card-img" />
+          <div class="project-card-tag">AI / MediaPipe</div>
+        </div>
+        <div class="project-card-body">
+          <h3>Anime Hand FX</h3>
+          <p>Real-time anime hand effects using AI-powered hand tracking with MediaPipe.</p>
+          <div class="project-tech"><span>JavaScript</span><span>MediaPipe</span></div><a
+            href="https://github.com/om657/anime-hand-fx" target="_blank" class="project-link">View on GitHub <i
+              class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="project-card" data-tilt>
+        <div class="project-card-img-wrap"><img src="assets/images/tomato_agent.png" alt="Tomato Agent"
+            class="project-card-img" />
+          <div class="project-card-tag">AI Agent</div>
+        </div>
+        <div class="project-card-body">
+          <h3>Tomato Agent</h3>
+          <p>Agricultural Super AI Agent — Crop health, nearby shops/doctors with real-time maps.</p>
+          <div class="project-tech"><span>Python</span><span>AI</span><span>Maps</span></div><a
+            href="https://github.com/om657/tomato-agent-2" target="_blank" class="project-link">View on GitHub <i
+              class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="project-card" data-tilt>
+        <div class="project-card-img-wrap"><img src="assets/images/elearning.png" alt="eLearning Platform"
+            class="project-card-img" />
+          <div class="project-card-tag">Web App</div>
+        </div>
+        <div class="project-card-body">
+          <h3>eLearning Platform</h3>
+          <p>Full-featured eLearning platform with responsive UI and course management.</p>
+          <div class="project-tech"><span>SCSS</span><span>HTML</span></div><a href="https://github.com/om657/elearning"
+            target="_blank" class="project-link">View on GitHub <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="project-card" data-tilt>
+        <div class="project-card-img-wrap"><img src="assets/images/face_attend.png" alt="Face Attendance"
+            class="project-card-img" />
+          <div class="project-card-tag">Computer Vision</div>
+        </div>
+        <div class="project-card-body">
+          <h3>Face Attendance System</h3>
+          <p>Automated attendance using face recognition with an intuitive GUI interface.</p>
+          <div class="project-tech"><span>Python</span><span>OpenCV</span></div><a
+            href="https://github.com/om657/Face_attendance" target="_blank" class="project-link">View on GitHub <i
+              class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="project-card" data-tilt>
+        <div class="project-card-img-wrap"><img src="assets/images/safari.png" alt="DreamSafari Holiday"
+            class="project-card-img" />
+          <div class="project-card-tag">Android</div>
+        </div>
+        <div class="project-card-body">
+          <h3>DreamSafari Holiday</h3>
+          <p>Android app for hotel exploration, bookings, membership and customer support.</p>
+          <div class="project-tech"><span>Java</span><span>Android</span></div><a
+            href="https://github.com/om657/DreamSafariHoliday" target="_blank" class="project-link">View on GitHub <i
+              class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="project-card" data-tilt>
+        <div class="project-card-img-wrap"><img src="assets/images/phishing.png" alt="Aizen Anti-Phishing"
+            class="project-card-img" />
+          <div class="project-card-tag">Extension</div>
+        </div>
+        <div class="project-card-body">
+          <h3>Aizen Anti-Phishing Guard</h3>
+          <p>Chrome extension to detect and warn about suspicious or blacklisted websites.</p>
+          <div class="project-tech"><span>CSS</span><span>JavaScript</span></div><a
+            href="https://github.com/om657/aizen-anti-phishing--extension" target="_blank" class="project-link">View on
+            GitHub <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="project-card" data-tilt>
+        <div class="project-card-img-wrap"><img src="assets/images/snake.png" alt="Ultimate Snake Game"
+            class="project-card-img" />
+          <div class="project-card-tag">Game</div>
+        </div>
+        <div class="project-card-body">
+          <h3>Ultimate Snake Game</h3>
+          <p>Feature-rich Python snake game with modern UI and enhanced gameplay.</p>
+          <div class="project-tech"><span>Python</span><span>Pygame</span></div><a
+            href="https://github.com/om657/ultimate-snake-game" target="_blank" class="project-link">View on GitHub <i
+              class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="project-card" data-tilt>
+        <div class="project-card-img-wrap"><img src="assets/images/scheduling.png" alt="Scheduling Algorithm"
+            class="project-card-img" />
+          <div class="project-card-tag">OS</div>
+        </div>
+        <div class="project-card-body">
+          <h3>Scheduling Algorithm</h3>
+          <p>OS scheduling algorithm implementations and process management.</p>
+          <div class="project-tech"><span>Shell</span><span>OS</span></div><a
+            href="https://github.com/om657/Scheduling-Algorithm-" target="_blank" class="project-link">View on GitHub <i
+              class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="project-card" data-tilt>
+        <div class="project-card-img-wrap"><img src="assets/images/ultroid.png" alt="Ultroid Bot"
+            class="project-card-img" />
+          <div class="project-card-tag">Bot</div>
+        </div>
+        <div class="project-card-body">
+          <h3>Forked Userbot (Ultroid)</h3>
+          <p>Advanced Multi-Featured Telegram UserBot built in Python using Telethon.</p>
+          <div class="project-tech"><span>Python</span><span>Telegram</span></div><a
+            href="https://github.com/om657/Ultroid" target="_blank" class="project-link">View on GitHub <i
+              class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="section" id="certifications">
+    <div class="section-header reveal">
+      <p class="section-label">Credentials</p>
+      <h2 class="section-title">Certifications</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="certs-grid reveal stagger-children">
+      <div class="cert-card" data-tilt><img src="assets/images/1.png" alt="AWS Cloud Foundations" />
+        <div class="cert-card-body">
+          <p><strong>Cloud Foundations</strong><br />AWS Academy</p>
+        </div>
+      </div>
+      <div class="cert-card" data-tilt><img src="assets/images/2.png" alt="AWS Machine Learning" />
+        <div class="cert-card-body">
+          <p><strong>Machine Learning Foundations</strong><br />AWS Educate</p>
+        </div>
+      </div>
+      <div class="cert-card" data-tilt><img src="assets/images/3.png" alt="Cloud 101" />
+        <div class="cert-card-body">
+          <p><strong>Cloud Computing 101</strong><br />AWS Educate</p>
+        </div>
+      </div>
+      <div class="cert-card" data-tilt><img src="assets/images/4.png" alt="Getting Started with Storage" />
+        <div class="cert-card-body">
+          <p><strong>Getting Started with Storage</strong><br />AWS Educate</p>
+        </div>
+      </div>
+      <div class="cert-card" data-tilt><img src="assets/images/5.png" alt="AWS Academy Cloud Foundations" />
+        <div class="cert-card-body">
+          <p><strong>AWS Academy Cloud Foundations</strong><br />Certificate — Om Hire</p>
+        </div>
+      </div>
+      <div class="cert-card credly-badge" data-tilt>
+        <a href="https://www.credly.com/badges/9e58c2f6-091e-417c-8c2f-b1c4db05ab35/public_url" target="_blank"
+          class="credly-link">
+          <img src="assets/images/ibm_ai.png" alt="Getting Started with Artificial Intelligence — IBM" />
+          <div class="cert-card-body">
+            <p><strong>Getting Started with AI</strong><br />IBM SkillsBuild — Credly Verified</p>
+            <span class="credly-verified"><i class="fas fa-check-circle"></i> Verified Badge</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section class="section" id="achievements">
+    <div class="section-header reveal">
+      <p class="section-label">Recognition</p>
+      <h2 class="section-title">Achievements</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="achievements-timeline reveal">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content"><img src="assets/images/sandip.jpg" alt="Sandip Foundation Trophy" />
+          <h3>🏆 Winner — 1st Prize</h3>
+          <p>Drishti National Level Event at Sandip Foundation's National Level Project Competition Fest.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content"><img src="assets/images/sanjivani.jpg" alt="Sanjivani Polytechnic Trophy" />
+          <h3>🏆 Winner — 1st Prize</h3>
+          <p>Tech-Mantra Event at Sanjivani Polytechnic's National Level Project Competition.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="section-header reveal">
+      <p class="section-label">Get In Touch</p>
+      <h2 class="section-title">Let's Connect</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="contact-card reveal">
+      <h3>Let's Build Something Amazing</h3>
+      <p class="sub">I'm always open to new opportunities and collaborations.</p>
+      <div class="social-grid">
+        <a href="https://github.com/om657" target="_blank" class="social-icon github" title="GitHub"><i
+            class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/om07h" target="_blank" class="social-icon linkedin" title="LinkedIn"><i
+            class="fab fa-linkedin-in"></i></a>
+        <a href="https://twitter.com/om657" target="_blank" class="social-icon twitter" title="Twitter"><i
+            class="fab fa-twitter"></i></a>
+        <a href="mailto:hireom07@gmail.com" class="social-icon email" title="Email"><i class="fas fa-envelope"></i></a>
+        <a href="https://instagram.com/_om_07_._" target="_blank" class="social-icon instagram" title="Instagram"><i
+            class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" id="footer">
+    <div class="footer-glow"></div>
+    <div class="footer-stars">
+      <span class="f-star"></span><span class="f-star"></span><span class="f-star"></span>
+      <span class="f-star"></span><span class="f-star"></span><span class="f-star"></span>
+      <span class="f-star"></span><span class="f-star"></span>
+    </div>
+    <div class="footer-content">
+      <div class="footer-brand">OM<span class="footer-dot">.</span></div>
+      <p class="footer-tagline">Crafting the future with AI, one line of code at a time.</p>
+      <div class="footer-divider"></div>
+      <p class="footer-copy">Made with <span class="heart-wrap"><span class="heart">&hearts;</span><span class="heart-glow"></span></span> by <span class="footer-name">Om Hire</span> &copy; 2025</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
